@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="weather-container">
+        <!-- Header -->
+        <header class="app-header">
+            <h1>Weather Finder</h1>
+            <p>Get the latest forecast for any city</p>
+        </header>
+
+        <!-- Input Section -->
+        <section class="input-section">
+            <input type="text" id="city-input" class="input-field" placeholder="Enter City Name (e.g., London)">
+            <input type="text" id="country-input" class="input-field" placeholder="Enter Country Name (e.g., United Kingdom)">
+            <button id="get-weather-btn" class="action-button">Get Weather</button>
+        </section>
+
+        <!-- Status Display: For loaders or error messages -->
+        <section id="status-section" class="status-section">
+            <div id="loader" class="loader hidden"></div>
+            <p id="error-message" class="error-message hidden"></p>
+        </section>
+
+        <!-- Weather Result Display -->
+        <section id="weather-result" class="weather-result hidden">
+            <h2 id="result-city-country" class="city-name">--</h2>
+            <div class="main-weather-info">
+                <img id="weather-icon" src="https://placehold.co/100x100/FFFFFF/FFFFFF?text=ICON" alt="Weather Icon" class="weather-icon">
+                <p id="result-temp" class="temperature">--°C</p>
+            </div>
+            <p id="result-description" class="weather-description">--</p>
+            <div class="weather-details">
+                <div class="detail-item">
+                    <span class="detail-label">Humidity</span>
+                    <span id="result-humidity" class="detail-value">--%</span>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">Wind Speed</span>
+                    <span id="result-wind" class="detail-value">-- m/s</span>
+                </div>
+            </div>
+        </section>
+    </div>
+    <script src="script.js" defer></script>
+</body>
+</html>
+
